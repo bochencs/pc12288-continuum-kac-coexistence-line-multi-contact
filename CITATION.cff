@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "PC-12288: Persistence of the Liquid-Vapor Coexistence Line and Multi-Contact Stability for Continuum Finite-Range Kac Pair Potentials"
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-28"
+url: "https://github.com/bochencs/pc12288-continuum-kac-coexistence-line-multi-contact"
